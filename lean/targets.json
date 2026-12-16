@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-224325-6533-ErdosGrahamEqualResiduesMinimizeCoverageDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b55f757afc26db27bca47828d250ea935acebb888e0487e245cdb0a55d5771a9",
+      "source": {
+        "revision": "365225b978faaf1411479328b07550dec272e68d",
+        "path": "README.md",
+        "sha256": "09b4725e0742bf278a8b5fdf79bf9bf9b290c4c38cbee03a5ccd79b781576f55",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "ErGr80, Section 3 “Covering Congruences”, printed p. 28 (PDF p. 24), last sentence of the paragraph beginning “For a finite set of moduli”; Erdős Problems 278, main statement, second question",
+        "prior_credit": "Paul Erdős and Ronald L. Graham posed the question. The catalogue and later literature attribute the affirmative answer to R. J. Simpson, Lemma 2.3. Michael Schroeder also cites the earlier theorem attributed to C. A. Rogers in Halberstam and Roth."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each finite set of prescribed moduli, is the covered density always minimized by choosing all residues equal? More precisely, for every common value $c\\in\\mathbb{Z}$ and every residue choice $a$, is it true that\n$$D_L((c)_{i\\in I})\\le D_L(a)?$$",
+          "title": "Erdős Problem 278 on minimizing coverage density with equal residues",
+          "value": "This formalization verifies whether any common residue gives the smallest covered fraction for arbitrary distinct positive moduli."
+        },
+        "zh": {
+          "statement": "对每个给定的有限模数集合，把所有剩余数取成同一个整数，是否总能使覆盖密度达到最小？具体而言，对任意共同值 $c\\in\\mathbb{Z}$ 及任意剩余数选择 $a$，是否都有\n$$D_L((c)_{i\\in I})\\le D_L(a)?$$",
+          "title": "埃尔德什第 278 题：取相同余数能否使覆盖密度最小",
+          "value": "对任意互异正模数，用一个完整周期精确计数，从而判定共同剩余数是否总给出最小覆盖密度。"
+        }
+      }
+    }
+  }
 }
